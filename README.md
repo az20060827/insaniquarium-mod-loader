@@ -12,6 +12,8 @@
 
 > **Status: α1 测试版，测试平台 Windows 11，支持中文版与英文版。** 请在备份存档后使用。
 
+> **AI 制作：** 本项目的代码由 AI 助手编写，功能构想与测试由 az20060827 完成。使用前请自行评估。
+
 **为《怪怪水族箱 / Insaniquarium》做的通用 MOD 加载器：** 把它改名成 `wsock32.dll` 放进游戏根目录，游戏启动时就会自动加载 `mods\` 下所有含 `mod.dll` 的子文件夹。不需要启动器、不需要手动注入、不改游戏自己的文件；卸载就是删掉放进去的东西。
 
 非官方同人项目。本项目与 PopCap Games、EA 及其授权方无关，也未获其认可。*Insaniquarium* 及其美术、名称和商标归其所有者所有。本项目**不包含任何游戏文件：你需要自己持有正版游戏。**
@@ -164,6 +166,8 @@ MIT（[LICENSE](LICENSE)），只覆盖本项目的源码、工具和文档；�
 # Insaniquarium MOD Loader
 
 > **Status: α1 test build, tested on Windows 11, supports both the Chinese and English editions.** Back up your saves first.
+
+> **Made with AI:** the code of this project was written by an AI assistant; the feature ideas and testing are by az20060827. Evaluate before use.
 
 **A universal MOD loader for 《怪怪水族箱》 / *Insaniquarium*:** rename it to `wsock32.dll` and drop it in the game root; at startup the game will automatically load every subfolder of `mods\` that contains a `mod.dll`. No launcher, no manual injection, no edits to the game's own files; to uninstall, just delete what you added.
 
